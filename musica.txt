@@ -2,3 +2,4 @@
 "Bohemian Rhapsody - Queen" 
 "Imagine - John Lennon" 
 "Hotel California - Eagles" 
+"Billie Jean - Michael Jackson" 
